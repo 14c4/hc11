@@ -72,6 +72,6 @@ Each dot is a Census tract, colored by `kfr_pooled_pooled_p25`. Hover over a dot
 ## Team Members' Neighborhood Pages
 
 - [Fahim Rashid: Long Island City](../lic-neighborhood/)
-- Joshua Franco: (link coming)
+- [Joshua Franco: Jackson Heights](../jh-neighborhood/)
 - Morgan Marc: (link coming)
 - Luciano Morote: (link coming)
